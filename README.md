@@ -18,8 +18,8 @@ protected
 public:
     KhachHang(string ma, string ten, string dc) {
         maKH = ma;
-        tenKH = ten,
-        diaChi = dc,
+        tenKH = ten;
+        diaChi = dc;
     }
 
     virtual ~KhachHang() {}
