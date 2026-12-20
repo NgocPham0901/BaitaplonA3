@@ -10,7 +10,7 @@ using namespace std;
 // 1. LOP KHACH HANG - LOP TRUU TUONG
 
 class KhachHang {
-protected
+protected :
     string maKH;
     string tenKH;
     string diaChi;
@@ -81,7 +81,7 @@ private:
 
 public:
     HoNgheoNuoc(string ma, string ten, string dc,
-                double tyLePhi = 0.005,
+                double tyLePhi = 0.05,
                 double tyLeGiam = 0.5)
         : KhachHangSinhHoat(ma, ten, dc, tyLePhi) {
         tyLeUuDai = tyLeGiam;
