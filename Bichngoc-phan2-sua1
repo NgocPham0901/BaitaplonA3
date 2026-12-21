@@ -8,6 +8,7 @@ struct Bac {
     int gioiHan;
     double donGia;
 };
+
 class BieuGia {
 protected:
     string ten;
@@ -22,6 +23,7 @@ public:
         return ten;
     }
 };
+
 class BacThang : public BieuGia {
 private:
     Bac bac[4];
@@ -38,7 +40,7 @@ public:
         bac[3].gioiHan = -1;
         bac[3].donGia = 15929;
     }
-    double tinhTien(int m3) {
+    double tinhTien(int m3) {+
         double tong = 0;
         int daTinh = 0;
         for (int i = 0; i < 4 && m3 > daTinh; i++) {
@@ -52,6 +54,7 @@ public:
         return tong;
     }
 };
+
 class MotGia : public BieuGia {
 private:
     double donGia;
@@ -71,6 +74,7 @@ public:
         return m3 * donGia;
     }
 };
+
 class TheoMuaKho : public BieuGia {
 private:
     double donGia;
@@ -94,6 +98,7 @@ public:
         return nguong * donGia + (m3 - nguong) * donGiaVuot;
     }
 };
+
 inline BieuGia* taoBieuGia(string ma) {
     if (ma == "BT") {
         return new BacThang();
