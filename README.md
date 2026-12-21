@@ -10,7 +10,7 @@ Bài tập lớn môn Lập trình Hướng đối tượng (LTHDT) — Nhóm A3
 | Thành viên 2 | Nguyễn Thị Bích Ngọc | Xây dựng hệ thống biểu giá nước theo mẫu thiết kế Strategy, cài đặt các phương thức tính tiền nước |
 | Thành viên 3 | Trần Thảo Nhi | Xây dựng lớp đồng hồ nước, lớp hóa đơn, tính lượng nước tiêu thụ, phí môi trường, VAT và ưu đãi |
 | Thành viên 4 | Nguyễn Thảo Nhi | Xây dựng lớp quản lý nước, menu chương trình, các chức năng nghiệp vụ, nhập xuất dữ liệu và thống kê |
-| Thành viên 5 | Phạm Trần Thái Ngọc | Kiểm thử chương trình, xây dựng bảng ca kiểm thử, chụp ảnh minh chứng, tổng hợp và hoàn thiện báo cáo, quản lý GitHub[cite: 3] |
+| Thành viên 5 | Phạm Trần Thái Ngọc | Kiểm thử chương trình, xây dựng bảng ca kiểm thử, chụp ảnh minh chứng, tổng hợp và hoàn thiện báo cáo, quản lý GitHub|
 
 ## Kiến trúc & yêu cầu OOP
 
