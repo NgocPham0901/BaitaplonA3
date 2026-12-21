@@ -1,0 +1,109 @@
+#ifndef BIEUGIA_H
+#define BIEUGIA_H
+#include <iostream>
+#include <string>
+using namespace std;
+const double DON_GIA_MOT_GIA = 10000;
+struct Bac {
+    int gioiHan;
+    double donGia;
+};
+class BieuGia {
+protected:
+    string ten;
+public:
+    BieuGia(string t = "") {
+        ten = t;
+    }
+    virtual ~BieuGia() {
+    }
+    virtual double tinhTien(int m3) = 0;
+    string tenBieuGia() {
+        return ten;
+    }
+};
+class BacThang : public BieuGia {
+private:
+    Bac bac[4];
+public:
+    BacThang()
+        : BieuGia("Bieu gia bac thang")
+    {
+        bac[0].gioiHan = 10;
+        bac[0].donGia = 5973;
+        bac[1].gioiHan = 20;
+        bac[1].donGia = 7052;
+        bac[2].gioiHan = 30;
+        bac[2].donGia = 8669;
+        bac[3].gioiHan = -1;
+        bac[3].donGia = 15929;
+    }
+    double tinhTien(int m3) {
+        double tong = 0;
+        int daTinh = 0;
+        for (int i = 0; i < 4 && m3 > daTinh; i++) {
+            int tran = m3;
+            if (bac[i].gioiHan != -1 && bac[i].gioiHan < m3) {
+                tran = bac[i].gioiHan;
+            }
+            tong = tong + (tran - daTinh) * bac[i].donGia;
+            daTinh = tran;
+        }
+        return tong;
+    }
+};
+class MotGia : public BieuGia {
+private:
+    double donGia;
+public:
+    MotGia(double dg = DON_GIA_MOT_GIA)
+        : BieuGia("Bieu gia mot gia")
+    {
+        donGia = dg;
+    }
+    void datDonGia(double dg) {
+        this->donGia = dg;
+    }
+    double tinhTien(int m3) {
+        if (m3 <= 0) {
+            return 0;
+        }
+        return m3 * donGia;
+    }
+};
+class TheoMuaKho : public BieuGia {
+private:
+    double donGia;
+    int nguong;
+    double donGiaVuot;
+public:
+    TheoMuaKho(double dg = 12000, int ng = 20, double dgv = 18000)
+        : BieuGia("Bieu gia mua kho")
+    {
+        donGia = dg;
+        nguong = ng;
+        donGiaVuot = dgv;
+    }
+    double tinhTien(int m3) {
+        if (m3 <= 0) {
+            return 0;
+        }
+        if (m3 <= nguong) {
+            return m3 * donGia;
+        }
+        return nguong * donGia + (m3 - nguong) * donGiaVuot;
+    }
+};
+inline BieuGia* taoBieuGia(string ma) {
+    if (ma == "BT") {
+        return new BacThang();
+    }
+    if (ma == "MG") {
+        return new MotGia();
+    }
+    if (ma == "MK") {
+        return new TheoMuaKho();
+    }
+    return NULL;
+}
+#endif
