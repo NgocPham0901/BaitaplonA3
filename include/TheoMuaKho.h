@@ -1,11 +1,14 @@
-#ifndef MOTGIA_H
-#define MOTGIA_H
+#ifndef THEOMUAKHO_H
+#define THEOMUAKHO_H
 #include "BieuGia.h"
-class MotGia : public BieuGia {
+extern const double GIA_MUA_KHO;
+extern const double GIA_MUA_MUA;
+class TheoMuaKho : public BieuGia {
 private:
-    double donGia;
+    int thang;
 public:
-    MotGia(double donGia = 8000);
+    TheoMuaKho(int thang = 1);
+    bool laMuaKho() const;
     double tinhTien(int m3) const;
     string ten() const;
 };
