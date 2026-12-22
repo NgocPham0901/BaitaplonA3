@@ -1,9 +1,10 @@
-# Dinh dang: LOAI|MA|TEN|CHI_SO_CU|CHI_SO_MOI
-SH|SH01|Nguyen Van An|100|108
-SH|SH02|Tran Thi Binh|50|70
-SH|SH03|Le Van Cuong|200|235
-HN|HN01|Pham Thi Dung|30|42
-HN|HN02|Hoang Van Em|10|15
-KD|KD01|Cua hang Hoa Binh|500|540
-SX|SX01|Xuong May Minh Phat|1000|1100
-SH|SH04|Vu Thi Hoa|77|77
+# Định dạng mỗi dòng: LOAI|MA|TEN|CHISO_CU|CHISO_MOI
+# LOAI: SH = Sinh hoạt, HN = Hộ nghèo, KD = Kinh doanh, SX = Sản xuất
+SH|KH001|Nguyen Van An|100|115
+SH|KH002|Tran Thi Binh|200|228
+HN|KH003|Le Van Cuong|50|58
+HN|KH004|Pham Thi Dung|30|42
+KD|KH005|Quan com Hoa Sen|500|540
+KD|KH006|Tap hoa Minh Anh|80|95
+SX|KH007|Xuong may Thanh Cong|1000|1100
+SX|KH008|Co so che bien gao|300|345
