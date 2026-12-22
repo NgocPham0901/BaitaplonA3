@@ -1,15 +1,30 @@
 
 #include "QuanLyNuoc.h"
+#include "KhachHang.h"
+#include "HoaDon.h"
 #include "KhachHangFactory.h"
 #include "BacThang.h"
 #include "MotGia.h"
-#include "TheoMua.h"
+#include "TheoMuaKho.h"
 
 #include <iostream>
 #include <sstream>
 #include <fstream>
 
 using namespace std;
+
+// ============================================================
+// KHAI BAO DU LIEU LOAI KHACH HANG
+// ============================================================
+
+const char* MA_LOAI[4] = {"SH", "HN", "KD", "SX"};
+
+const char* TEN_LOAI[4] = {
+    "Sinh hoat",
+    "Ho ngheo",
+    "Kinh doanh",
+    "San xuat"
+};
 
 // Ham kiem tra chuoi co phai so nguyen hop le hay khong
 static bool docSo(const string& s, int& kq) {
@@ -176,7 +191,7 @@ void QuanLyNuoc::doiBieuGia(int kieu, int thang) {
         else if (kieu == 2)
             bg = new MotGia();
         else
-            bg = new TheoMua(thang);
+            bg = new TheoMuaKho(thang);
 
         dsKhachHang[i]->setBieuGia(bg);
     }
