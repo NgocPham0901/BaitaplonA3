@@ -10,3 +10,5 @@ public:
     string ten() const;
 };
 #endif
+
+
