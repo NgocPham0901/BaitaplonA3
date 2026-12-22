@@ -1,0 +1,9 @@
+# Dinh dang: LOAI|MA|TEN|CHI_SO_CU|CHI_SO_MOI
+SH|SH01|Nguyen Van An|100|108
+SH|SH02|Tran Thi Binh|50|70
+SH|SH03|Le Van Cuong|200|235
+HN|HN01|Pham Thi Dung|30|42
+HN|HN02|Hoang Van Em|10|15
+KD|KD01|Cua hang Hoa Binh|500|540
+SX|SX01|Xuong May Minh Phat|1000|1100
+SH|SH04|Vu Thi Hoa|77|77
